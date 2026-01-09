@@ -1,0 +1,54 @@
+orm # Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Lambda packages
+terraform/modules/ingestion/lambda/*/package/
+terraform/modules/ingestion/lambda_packages/*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+terraform/tfplan
+test_output.tif
+*.log
+app/.hypothesis/unicode_data/15.0.0/charmap.json.gz
+terraform/ecs-migration.tfplan
+data/other/owda.nc
+data/other/EGM2008_2p5arcmin.nc4
+ecr_password.txt
+.hypothesis/tmp/tmpccuyhcqd
